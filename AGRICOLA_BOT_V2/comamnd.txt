@@ -1,0 +1,56 @@
+ver la version de python
+py --version 
+------------------------------------------------------------
+crear el ambiente virtual local
+python -m venv .venv
+------------------------------------------------------------
+activar el entorno virtual local
+.\.venv\Scripts\activate
+------------------------------------------------------------
+instalar todas las dependencias del proyecto en el archivo requerient
+pip install -r requirements.txt
+------------------------------------------------------------
+para instalar los modelos  de ollama
+ollama pull gemma3:1b
+ollama pull gemma3:4b
+ollama pull bge-m3
+ollama pull bge-m3:367m ==> este o existe
+ollama pull bge-m3:567m
+------------------------------------------------------------
+pip install faiss-cpu
+
+----------------------------------------------
+cloud oracle
+Allow group 'Default'/'ADMIN_FRANCISCO' to manage all-resources in compartment AGRICOLA_BOT
+Allow group 'Default'/'ADMIN_FRANCISCO' to use cloud-shell in  tenancy
+
+CLOUD SHELL ==> cstutorial
+
+If you would like to run it again, you can do that by typing cstutorial in your Cloud Shell terminal at any time. PARA VERLO NUEVAMENTE
+
+comandos el cloud shell
+ssh-keygen -b 2048 -t rsa -f cloudshellkey
+
+ ls -a -> para ver carpetas ocultas
+  rm -rf cloudshellkey cloudshellkey.pub --> eliminar estos archivos
+  mkdir .ssh  -> crear nuestro archivo oculto
+  cd .ssh --> para acceder a la carpeta
+
+  ssh -i cloudshellkey opc@158.179.209.139  --> para entrar en nuestra compu virtual
+
+  sudo yum -y install httpd --> instalar este paquete en nuestra maquina
+  debe versi asi -->[opc@[nombredelainstancia] ~]$ sudo yum -y install httpd
+
+  sudo firewall-cmd --permanent --add-port=80/tcp   -->darle acceso ainternet a lamaquina virtual y que lo guarde el cambio permaneente
+
+  sudo firewall-cmd --reload --> recargar las configuraciones del firewall
+
+  sudo systemctl start httpd  -> inicializar el paquete httpd
+
+  sudo su  --> cambiamos lospermisos a root aumentamos el nivel de autorizacion
+
+  echo "<h1>Server uno</h1>"  --> escribir en la consola
+
+  echo "<h1>Server uno</h1>" >> /var/www/html/index.html  --> guardar el contenido del h1 en un archivo html en una ruta especifica
+
+  cat /var/www/html/index.html  --> con esto se ve lo que guardaste en la ruta
