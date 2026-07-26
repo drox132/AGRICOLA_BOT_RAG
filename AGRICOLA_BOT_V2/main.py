@@ -1,12 +1,6 @@
-import os
-from annotated_types import doc
-from dotenv import load_dotenv
 from langchain.schema import Document
 from langchain_core.runnables import chain
-from streamlit import context
-from transformers import AutoTokenizer
 from langchain_text_splitters import CharacterTextSplitter
-from langchain_ollama import OllamaEmbeddings, OllamaLLM, embeddings
 from langchain_community.vectorstores import FAISS
 from langchain_community.document_loaders import PyPDFLoader , PyMuPDFLoader
 from langchain_google_genai import ChatGoogleGenerativeAI
@@ -14,7 +8,6 @@ from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-import re
 from flask import Flask, render_template, request
 
 
