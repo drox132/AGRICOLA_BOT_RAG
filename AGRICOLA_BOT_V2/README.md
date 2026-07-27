@@ -1,4 +1,4 @@
-# 🌱 Manual del Colaborador AGRICOLA_BOT
+# 🌱 Manual del Colaborador AGRICOLA_BOT_V2
 
 <p align="center">
 
@@ -266,6 +266,14 @@ Desarrollador de Software
 GitHub
 
 https://github.com/drox132
+
+# 🚀 Evidencia Deploy
+#http://158.179.209.139
+
+<img width="827" height="185" alt="image" src="https://github.com/user-attachments/assets/d0efbe13-5f48-4b30-8197-6d635c3fdbe6" />
+<img width="1269" height="667" alt="image" src="https://github.com/user-attachments/assets/93be8bf8-bf35-4e8a-ad5a-8a74e8b5905d" />
+<img width="1271" height="606" alt="image" src="https://github.com/user-attachments/assets/5d011d42-dec1-466d-902a-9bc5fd1ef12f" />
+
 
 ---
 
